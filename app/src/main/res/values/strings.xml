@@ -1,0 +1,156 @@
+<resources>
+    <string name="app_name">30 Dias de Filosofia</string>
+
+    <!--
+        Os 30 itens da lista de dicas de filosofia
+    -->
+    <!-- Item 1 -->
+    <string name="maieutica_title">Maiêutica (Epistemologia / Ética)</string>
+    <string name="maieutica_text">Método socrático de conduzir o interlocutor a descobrir a verdade por si mesmo através de perguntas consecutivas, partindo do princípio de que o conhecimento já está na alma.</string>
+    <string name="maieutica_image_description">Estátua de Sócrates na Academia de Atenas</string>
+
+    <!-- Item 2 -->
+    <string name="teoria_das_formas_title">Teoria das Formas/Ideias (Metafísica)</string>
+    <string name="teoria_das_formas_text">Conceito platônico de que o mundo sensível (físico) é apenas uma cópia imperfeita e mutável de um mundo inteligível ideal, onde residem as verdade absolutas e eternas.</string>
+    <string name="teoria_das_formas_image_description">Busto de Platão</string>
+
+    <!-- Item 3 -->
+    <string name="hilemorfismo_title">Hilemorfismo (Metafísica)</string>
+    <string name="hilemorfismo_text">Teoria aristotélica de que todas as coisas físicas são necessariamente compostas por duas dimensões indissociáveis: a matéria (o potencial) e a forma (a atualização daquilo que a coisa é).</string>
+    <string name="hilemorfismo_image_description">Busto de Aristóteles</string>
+
+    <!-- Item 4 -->
+    <string name="eudaimonia_title">Eudaimonia (Ética)</string>
+    <string name="eudaimonia_text">Conceito grego clássico, central em Aristóteles, que define a felicidade não como um prazer momentâneo, mas como o florescimento humano alcançado através de uma vida virtuosa e racional.</string>
+    <string name="eudaimonia_image_description">Busto de Aristóteles</string>
+
+    <!-- Item 5 -->
+    <string name="ataraxia_title">Ataraxia (Ética)</string>
+    <string name="ataraxia_text">Ideal de imperturbabilidade da alma e paz mental defendido pelo Epicurismo e pelo Estoicismo, alcançado pelo controle dos desejos ou pela aceitação daquilo que não se pode mudar.</string>
+    <string name="ataraxia_image_description">Busto de Epicuro</string>
+
+    <!-- Item 6 -->
+    <string name="iluminacao_divina_title">Iluminação Divina (Epistemologia)</string>
+    <string name="iluminacao_divina_text">Teoria de Santo Agostinho que adapta Platão ao cristianismo, afirmando que a mente humana é incapaz de alcançar verdades eternas por si mesma, necessitando da luz de Deus para compreender o inteligível.</string>
+    <string name="iluminacao_divina_image_description">Retrato de Santo Agostinho de Philippe de Champaigne, século XVII</string>
+
+    <!-- Item 7 -->
+    <string name="escolastica_title">Escolástica (Metodologia / Teologia)</string>
+    <string name="escolastica_text">Método de pensamento crítico dominante nas universidades medievais, consolidado por São Tomás de Aquino, focado em harmonizar a fé cristã com a razão helênica (especialmente Aristóteles).</string>
+    <string name="escolastica_image_description">Tomás de Aquino segundo Gentile da Fabriano</string>
+
+    <!-- Item 8 -->
+    <string name="nominalismo_title">Nominalismo (Metafísica / Lógica)</string>
+    <string name="nominalismo_text">Proposta de Guilherme de Ockham no debate dos universais, defendendo que conceitos abstratos (como \"humanidade\") não possuem existência real externa, sendo apenas nomes ou rótulos humanos.</string>
+    <string name="nominalismo_image_description">Vitral de Guilherme de Ockham na Igreja de Todos os Santos em Ockham, Surrey</string>
+
+    <!-- Item 9 -->
+    <string name="realismo_politico_title">Realismo Político (Filosofia Política)</string>
+    <string name="realismo_politico_text">Abordagem de Nicolau Maquiavel que rompe com o idealismo político utópico, focando em como o poder político realmente funciona e como ele é mantido na prática jurídica e social.</string>
+    <string name="realismo_politico_image_description">Retrato de Nicolau Maquiavel</string>
+
+    <!-- Item 10 -->
+    <string name="dualismo_cartesiano_title">Dualismo Cartesiano (Metafísica / Mente)</string>
+    <string name="dualismo_cartesiano_text">Proposta de René Descartes que divide a realidade em duas substâncias distintas: a res cogitans (sujeito pensante/mente) e a res extensa (matéria física/corpo).</string>
+    <string name="dualismo_cartesiano_image_description">Retrato de René Descartes, por Frans Hals</string>
+
+    <!-- Item 11 -->
+    <string name="monismo_de_substancia_title">Monismo de Substância (Metafísica)</string>
+    <string name="monismo_de_substancia_text">Teoria radical de Baruch Spinoza em oposição a Descartes, afirmando que existe apenas uma única substância infinita no universo (Deus ou a Natureza), da qual mente e corpo são apenas atributos.</string>
+    <string name="monismo_de_substancia_image_description">Retrato de Baruch Espinoza</string>
+
+    <!-- Item 12 -->
+    <string name="tabula_rasa_title">Tábula Rasa (Epistemologia)</string>
+    <string name="tabula_rasa_text">Tese empirista de John Locke de que a mente humana nasce completamente em branco, desprovida de ideias inatas, e que todo o conhecimento é adquirido exclusivamente por meio da experiência sensível.</string>
+    <string name="tabula_rasa_image_description">Retrato de John Locke</string>
+
+    <!-- Item 13 -->
+    <string name="contratualismo_title">Contratualismo (Filosofia Política)</string>
+    <string name="contratualismo_text">Teoria desenvolvida por Hobbes, Locke e Rousseau de que a sociedade civil e a legitimidade do Estado nascem de um pacto ou contrato social hipotético firmado entre indivíduos livres.</string>
+    <string name="contratualismo_image_description">Capa original de Leviatã, de Thomas Hobbes, no qual ele discute o conceito de contrato social</string>
+
+    <!-- Item 14 -->
+    <string name="ceticismo_radical_title">Ceticismo Radical (Epistemologia)</string>
+    <string name="ceticismo_radical_text">Abordagem de David Hume que questiona os limites da razão humana, argumentando que a causalidade (relação de causa e efeito) é apenas um hábito psicológico induzido pela repetição, e não uma lei lógica universal.</string>
+    <string name="ceticismo_radical_image_description">David Hume, retratado por Allan Ramsay (1713-1784) em 1766. Edimburgo, Scottish National Portrait Gallery</string>
+
+    <!-- Item 15 -->
+    <string name="idealismo_transcendental_title">Idealismo Transcendental (Epistemologia)</string>
+    <string name="idealismo_transcendental_text">Revolução copernicana de Immanuel Kant que propõe que não conhecemos a realidade em si (\"a coisa em si\"), mas apenas como ela nos aparece filtrada pelas estruturas inatas de nossa mente (Espaço, Tempo e Categorias).</string>
+    <string name="idealismo_transcendental_image_description">Retrato de Immanuel Kant</string>
+
+    <!-- Item 16 -->
+    <string name="imperativo_categorico_title">Imperativo Categórico (Ética)</string>
+    <string name="imperativo_categorico_text">Princípio ético kantiano que dita que uma ação só é moralmente correta se puder ser universalizada, ou seja, se a regra por trás dela puder se aplicar a qualquer ser humano sem contradição.</string>
+    <string name="imperativo_categorico_image_description">Immanuel Kant por J. L. Raab, baseado em pintura de Döbler</string>
+
+    <!-- Item 17 -->
+    <string name="dialetica_idealista_title">Dialética Idealista (Metafísica / História)</string>
+    <string name="dialetica_idealista_text">Sistema de G.W.F. Hegel que vê a realidade e a história como um processo dinâmico de evolução constante através da contradição, movido pelo choque entre uma Tese e uma Antítese, resultando em uma Síntese.</string>
+    <string name="dialetica_idealista_image_description">Retrato pictórico do filósofo Georg Wilhelm Friedrich Hegel</string>
+
+    <!-- Item 18 -->
+    <string name="materialismo_historico_dialetico_title">Materialismo Histórico-Dialético (Filosofia Política / Economia)</string>
+    <string name="materialismo_historico_dialetico_text">Adaptação de Karl Marx à dialética hegeliana, propondo que a história das sociedades é determinada não pelas ideias, mas pelas condições materiais e pelas relações econômicas de produção (luta de classes).</string>
+    <string name="materialismo_historico_dialetico_image_description">Retrato por John Jabez Edwin Mayall, 1875</string>
+
+    <!-- Item 19 -->
+    <string name="utilitarismo_title">Utilitarismo (Ética)</string>
+    <string name="utilitarismo_text">Teoria ética formulada por Jeremy Bentham e refinada por John Stuart Mill, baseada no princípio de que a ação correta é aquela que maximiza a felicidade e o bem-estar para o maior número possível de indivíduos.</string>
+    <string name="utilitarismo_image_description">Retrato de John Stuart Mill</string>
+
+    <!-- Item 20 -->
+    <string name="angustia_existencial_title">Angústia Existencial (Existencialismo)</string>
+    <string name="angustia_existencial_text">Conceito de Søren Kierkegaard que define o sentimento profundo de vertigem experimentado pelo ser humano ao se conscientizar de seu livre-arbítrio e da total responsabilidade sobre suas escolhas morais.</string>
+    <string name="angustia_existencial_image_description">Desenho não terminado de Kierkegaard feito pelo seu primo, Niels Christian Kierkegaard c. 1840</string>
+
+    <!-- Item 21 -->
+    <string name="niilismo_title">Niilismo (Metafísica / Valores)</string>
+    <string name="niilismo_text">Diagnóstico de Friedrich Nietzsche sobre a modernidade (a \"morte de Deus\"), apontando para a perda de validade dos valores tradicionais, das verdades absolutas e de um sentido intrínseco para a existência humana.</string>
+    <string name="niilismo_image_description">Nietzsche em 1875</string>
+
+    <!-- Item 22 -->
+    <string name="fenomenologia_title">Fenomenologia (Epistemologia / Mente)</string>
+    <string name="fenomenologia_text">Método fundado por Edmund Husserl focado no estudo das estruturas da consciência a partir das experiências vividas na primeira pessoa, suspendendo juízos preconcebidos sobre o mundo exterior (epoché).</string>
+    <string name="fenomenologia_image_description">Edmund Husserl em 1910</string>
+
+    <!-- Item 23 -->
+    <string name="atomismo_logico_title">Atomismo Lógico (Filosofia da Linguagem)</string>
+    <string name="atomismo_logico_text">Proposta do início do século XX liderada por Bertrand Russell e Ludwig Wittgenstein, buscando decompor a linguagem e o pensamento em seus componentes lógicos e fatos empíricos mais simples possíveis.</string>
+    <string name="atomismo_logico_image_description">Bertrand Russell em 1936</string>
+
+    <!-- Item 24 -->
+    <string name="giro_linguistico_title">Giro Linguístico (Filosofia da Linguagem)</string>
+    <string name="giro_linguistico_text">Mudança de paradigma na filosofia contemporânea que passa a enxergar a linguagem não apenas como uma ferramenta para descrever o mundo, mas como a própria estrutura que molda o que podemos compreender da realidade.</string>
+    <string name="giro_linguistico_image_description">Retrato de Ferdinand de Saussure</string>
+
+    <!-- Item 25 -->
+    <string name="existencia_precede_essencia_title">A Existência Precede a Essência (Existencialismo)</string>
+    <string name="existencia_precede_essencia_text">Máxima de Jean-Paul Sartre postulando que os seres humanos não possuem uma natureza predefinida ou um propósito inato; nós nascemos primeiro e, por meio de nossas ações cotidianas, construímos quem somos.</string>
+    <string name="existencia_precede_essencia_image_description">Jean-Paul Sartre em 1967</string>
+
+    <!-- Item 26 -->
+    <string name="escola_de_frankfurt_title">Escola de Frankfurt / Teoria Crítica (Sociologia / Filosofia Política)</string>
+    <string name="escola_de_frankfurt_text">Corrente de pensamento de Adorno, Horkheimer e Marcuse que analisa criticamente as dinâmicas sociais modernas, a dominação técnica e a mercantilização da cultura pela sociedade industrial.</string>
+    <string name="escola_de_frankfurt_image_description">Max Horkheimer (à esquerda), Theodor Adorno (à direita) e Jürgen Habermas (em segundo plano, à direita), Heidelberg (1964)</string>
+
+    <!-- Item 27 -->
+    <string name="desconstrucao_title">Desconstrução (Pós-Estruturalismo)</string>
+    <string name="desconstrucao_text">Estratégia de análise textual criada por Jacques Derrida para expor e questionar as oposições binárias e as hierarquias ocultas que sustentam os discursos e a metafísica ocidental.</string>
+    <string name="desconstrucao_image_description">Desenho de retrato de Jackie Élie Derrida</string>
+
+    <!-- Item 28 -->
+    <string name="biopolitica_title">Biopolítica (Filosofia Política)</string>
+    <string name="biopolitica_text">Conceito de Michel Foucault que investiga as formas modernas pelas quais o Estado e as instituições gerenciam, regulam e exercem controle direto sobre os corpos físicos e os processos biológicos das populações.</string>
+    <string name="biopolitica_image_description">Michel Foucault durante uma visita ao Brasil em 1974</string>
+
+    <!-- Item 29 -->
+    <string name="agambenismo_title">Agambenismo / Homo Sacer (Filosofia Política / Direito)</string>
+    <string name="agambenismo_text">Conceito contemporâneo desenvolvido por Giorgio Agamben sobre o indivíduo que pode ser morto sem que isso seja considerado um homicídio, ilustrando o estado de exceção permanente no ordenamento jurídico moderno.</string>
+    <string name="agambenismo_image_description">Giorgio Agamben em 2009</string>
+
+    <!-- Item 30 -->
+    <string name="realismo_especulativo_title">Realismo Especulativo (Metafísica Contemporânea)</string>
+    <string name="realismo_especulativo_text">Movimento recente que busca resgatar a metafísica e a filosofia da ciência do subjetivismo kantiano, defendendo que a filosofia pode e deve pensar o mundo e os objetos independentemente da existência ou percepção humana.</string>
+    <string name="realismo_especulativo_image_description">Foto de Quentin Meillassoux em 2025</string>
+</resources>
