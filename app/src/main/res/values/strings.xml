@@ -1,6 +1,13 @@
 <resources>
     <string name="app_name">30 Dias de Filosofia</string>
 
+    <string name="keyboard_arrow_up_24px_description">
+        Fechar dica
+    </string>
+    <string name="keyboard_arrow_down_24px_description">
+        Abrir dica
+    </string>
+
     <!--
         Os 30 itens da lista de dicas de filosofia
     -->
